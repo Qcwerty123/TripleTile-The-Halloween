@@ -1,0 +1,904 @@
+{
+    "tileDatas": [
+        {
+            "sortingOrderSpr": 800,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 2.1999990940093996,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 600,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 602,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 604,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 606,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 608,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 610,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 0.19999903440475465,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 612,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": -0.8000008463859558,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 614,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": -1.8000006675720215,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 500,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 502,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 504,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 506,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 508,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 0.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 510,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 0.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 512,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": -0.3000010848045349,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 514,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -0.3000010848045349,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 400,
+            "spawnPosition": {
+                "x": -2.0,
+                "y": 4.200000762939453,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 402,
+            "spawnPosition": {
+                "x": 2.0,
+                "y": 4.200000762939453,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 404,
+            "spawnPosition": {
+                "x": -2.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 406,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 408,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 410,
+            "spawnPosition": {
+                "x": 2.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 412,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 414,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 416,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 418,
+            "spawnPosition": {
+                "x": -2.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 420,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 422,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 424,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 426,
+            "spawnPosition": {
+                "x": 2.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 428,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 0.19999903440475465,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 430,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 0.19999903440475465,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 300,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 3.6999998092651369,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 302,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 3.6999998092651369,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 304,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 306,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 308,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 310,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 312,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 314,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 200,
+            "spawnPosition": {
+                "x": -2.0,
+                "y": 4.200000762939453,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 202,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 4.200000762939453,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 204,
+            "spawnPosition": {
+                "x": 2.0,
+                "y": 4.200000762939453,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 206,
+            "spawnPosition": {
+                "x": -2.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 208,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 210,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 212,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 214,
+            "spawnPosition": {
+                "x": 2.0,
+                "y": 3.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 216,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 218,
+            "spawnPosition": {
+                "x": 0.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 220,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 2.1999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 222,
+            "spawnPosition": {
+                "x": -2.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 224,
+            "spawnPosition": {
+                "x": -1.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 226,
+            "spawnPosition": {
+                "x": 1.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 228,
+            "spawnPosition": {
+                "x": 2.0,
+                "y": 1.1999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 100,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 3.6999998092651369,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 102,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 3.6999998092651369,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 104,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 106,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 108,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 110,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 2.6999988555908205,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 112,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 114,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 116,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 118,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 1.6999987363815308,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        }
+    ],
+    "cardDatas": [
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 15
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 15
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 15
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 15
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 6
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 0
+        },
+        {
+            "cardType": 0,
+            "isUse": false,
+            "ammount": 0
+        },
+        {
+            "cardType": 0,
+            "isUse": false,
+            "ammount": 0
+        }
+    ]
+}

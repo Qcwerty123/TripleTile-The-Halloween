@@ -1,0 +1,202 @@
+{
+    "tileDatas": [
+        {
+            "sortingOrderSpr": 900,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 500,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 300,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 100,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 102,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 104,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 106,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 108,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 110,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 112,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 114,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 116,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        }
+    ],
+    "cardDatas": [
+        {
+            "cardType": 0,
+            "isUse": false,
+            "ammount": 0
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": false,
+            "ammount": 0
+        },
+        {
+            "cardType": 0,
+            "isUse": false,
+            "ammount": 0
+        },
+        {
+            "cardType": 0,
+            "isUse": false,
+            "ammount": 0
+        }
+    ]
+}

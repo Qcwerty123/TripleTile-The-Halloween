@@ -1,0 +1,358 @@
+{
+    "tileDatas": [
+        {
+            "sortingOrderSpr": 100,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 102,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 104,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 106,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 108,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 110,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 112,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 114,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": 0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 116,
+            "spawnPosition": {
+                "x": -2.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 118,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 120,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 122,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 124,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 126,
+            "spawnPosition": {
+                "x": 2.5,
+                "y": -0.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 128,
+            "spawnPosition": {
+                "x": -2.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 130,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 132,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 134,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 136,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 138,
+            "spawnPosition": {
+                "x": 2.5,
+                "y": -1.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 140,
+            "spawnPosition": {
+                "x": -1.5,
+                "y": -2.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 142,
+            "spawnPosition": {
+                "x": -0.5,
+                "y": -2.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 144,
+            "spawnPosition": {
+                "x": 0.5,
+                "y": -2.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "sortingOrderSpr": 146,
+            "spawnPosition": {
+                "x": 1.5,
+                "y": -2.5,
+                "z": 0.0
+            },
+            "scale": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        }
+    ],
+    "cardDatas": [
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        },
+        {
+            "cardType": 0,
+            "isUse": true,
+            "ammount": 3
+        }
+    ]
+}
